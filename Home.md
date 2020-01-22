@@ -1,7 +1,7 @@
 ## Pitch
 
 Application de suivi d'activité des prestataires.  
-Les deux principaux besoins couverts sont le suivi du volume d'activité par prestataire, par service ou projet, ainsi que la planification des périodes d'absences par équipe.  
+Les deux principaux besoins couverts sont le suivi du volume d'activité par prestataire, par service ou projet, ainsi que la planification de leurs périodes d'absence par équipe.  
 Les prestataires saisissent le détail de leur activité ou leur absence par par demi-journée, le manager valide chaque mois écoulé.  
 L'application gère des rappels automatiques et propose des rapports web ou pdf.  
   
