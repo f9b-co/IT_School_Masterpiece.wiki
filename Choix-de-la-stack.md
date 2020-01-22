@@ -1,5 +1,6 @@
 Front = Angular  
-  
+- Documentation très complète
+- Grande communauté  
   
 Back = Java  
   
