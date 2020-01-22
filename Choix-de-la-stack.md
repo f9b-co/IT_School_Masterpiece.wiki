@@ -1,7 +1,10 @@
-Angular  
+Front = Angular  
   
   
-Java  
+Back = Java  
   
   
+BdD = PostgreSQL  
   
+  
+
