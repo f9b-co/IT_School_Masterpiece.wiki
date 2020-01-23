@@ -1,9 +1,9 @@
-Front = Angular  
-- Documentation très complète
-- Grande communauté  
+Front = Angular / TypeScript  
+- Documentation très complète, et grande communauté
+- Nombreuses fonctionnalités natives (routage, authentification, appels de web services, etc)
   
-Back = Java  
-  
+Back = Spring / Java  
+- Environnement principal en alternance comme en formation...  
   
 BdD = PostgreSQL 
 - Structure de données stable adaptée
