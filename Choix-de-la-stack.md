@@ -5,9 +5,10 @@ Front = Angular / TypeScript
 Back = Spring / Java  
 - Environnement principal en alternance comme en formation...  
   
-BdD = PostgreSQL 
+BdD = MySQL 
 - Structure de données stable adaptée
 - Intégrité des données souhaitée
+- Outil de modélisation intégré à l'interface graphique Workbench
   
   
 
